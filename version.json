@@ -1,7 +1,7 @@
 {
- "code": 2,
- "name": "1.1",
- "neu": "Coach: Eröffnungen selbst spielen, mit Erklärungen und Training",
- "datei": "angriffsschach-1.1.apk",
- "sha256": "4fefe52c3ddb1fe3578c7d11b09ea1f13762fa50422624a940de243e6bade4b8"
+ "code": 3,
+ "name": "1.2",
+ "neu": "Neuer Aufbau mit Kursen, Drill, Zeitrennen und Fallen",
+ "datei": "angriffsschach-1.2.apk",
+ "sha256": "9c91f405824291441599cf720fb7c0ea6cbe41b86fc2cf3e4e1a4a0db089a976"
 }
